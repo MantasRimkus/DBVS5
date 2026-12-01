@@ -1,4 +1,4 @@
-﻿USE RRT;
+USE RRT;
 GO
 
 -- 1. ar visų asmenų el. paštai įvesti teisingai - ar įvestas, ar normalus formatas, ar domenas yra Domenas lentelėj, ar prieš @ yra vardas.pavarde
